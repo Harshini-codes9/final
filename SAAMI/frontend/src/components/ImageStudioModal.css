@@ -1,0 +1,250 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.studio-modal {
+  background: #f4f6fa;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 1200px;
+  height: 85vh;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.studio-left {
+  flex: 1;
+  background: #f4f6fa;
+  padding: 30px;
+  overflow-y: auto;
+  border-right: 1px solid #e2e8f0;
+}
+
+.studio-right {
+  flex: 1;
+  background: #ffffff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.studio-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.studio-section {
+  margin-bottom: 25px;
+}
+
+.studio-section label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.studio-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  resize: vertical;
+  background: #fff;
+}
+
+.studio-controls-grid {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.control-group label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.pill-group {
+  display: flex;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 2px;
+}
+
+.pill-btn {
+  background: transparent;
+  border: none;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4a5568;
+  cursor: pointer;
+  border-radius: 18px;
+  transition: all 0.2s;
+}
+
+.pill-btn.active {
+  background: #6d5bd0;
+  color: #fff;
+}
+
+.thumbnail-grid {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.thumbnail-box {
+  flex: 1;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.thumbnail-box.selected {
+  border-color: #6d5bd0;
+  box-shadow: 0 0 0 2px rgba(109, 91, 208, 0.2);
+}
+
+.thumbnail-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.regenerate-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #4a5568;
+  cursor: pointer;
+}
+.regenerate-btn:hover {
+  background: #e2e8f0;
+}
+
+.studio-right-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.studio-right-header h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.badge {
+  background: #e0e7ff;
+  color: #6d5bd0;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.preview-container {
+  flex: 1;
+  background: #f4f6fa;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.main-preview-img {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 15px;
+}
+.selected-indicator {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.caption-builder label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.caption-box {
+  position: relative;
+}
+.caption-box textarea {
+  width: 100%;
+  padding: 12px;
+  padding-right: 60px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #f4f6fa;
+  font-size: 0.85rem;
+  resize: vertical;
+}
+.copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 15px;
+}
+.text-only-btn {
+  flex: 1;
+  padding: 12px;
+  background: #e2e8f0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.save-publish-btn {
+  flex: 2;
+  padding: 12px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}

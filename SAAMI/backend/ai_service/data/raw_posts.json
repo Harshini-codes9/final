@@ -1,0 +1,544 @@
+[
+  {
+    "text": "First-mover advantage is overrated. Second-mover advantage \u2014 learning from others' mistakes and executing better \u2014 wins far more often. Think Google vs. AltaVista.",
+    "likes": 1890,
+    "comments": 267,
+    "shares": 520,
+    "topic_hint": "strategy",
+    "engagement_score": 3984,
+    "date": "2026-10-31"
+  },
+  {
+    "text": "The most productive people I know don't manage time \u2014 they manage energy. A 2-hour deep work block in the morning beats 6 hours of distracted grinding.",
+    "likes": 2560,
+    "comments": 345,
+    "shares": 780,
+    "topic_hint": "productivity",
+    "engagement_score": 5590,
+    "date": "2026-10-30"
+  },
+  {
+    "text": "Async communication is the unlock for distributed teams. When everyone can respond on their own schedule, you eliminate meeting overload and unlock deep work. Default to async.",
+    "likes": 1230,
+    "comments": 167,
+    "shares": 385,
+    "topic_hint": "productivity",
+    "engagement_score": 2719,
+    "date": "2026-10-29"
+  },
+  {
+    "text": "The algorithm rewards consistency over virality. Post 3x a week with genuine insight for 90 days and watch what happens to your reach. Slow and steady wins LinkedIn.",
+    "likes": 980,
+    "comments": 123,
+    "shares": 265,
+    "topic_hint": "marketing",
+    "engagement_score": 2021,
+    "date": "2026-10-28"
+  },
+  {
+    "text": "Product-market fit isn't a milestone, it's a moving target. What your customers needed last year may not be what they need today. Stay close to the problem.",
+    "likes": 1340,
+    "comments": 175,
+    "shares": 365,
+    "topic_hint": "strategy",
+    "engagement_score": 2785,
+    "date": "2026-10-27"
+  },
+  {
+    "text": "The half-life of a technical skill is now 2.5 years. Continuous learning isn't a nice-to-have \u2014 it's a survival skill in the modern workforce.",
+    "likes": 1450,
+    "comments": 178,
+    "shares": 390,
+    "topic_hint": "education",
+    "engagement_score": 2976,
+    "date": "2026-10-26"
+  },
+  {
+    "text": "OKRs only work if leadership models them publicly. When the CEO shares their quarterly goals openly, the whole organization follows. Transparency is infectious.",
+    "likes": 870,
+    "comments": 109,
+    "shares": 230,
+    "topic_hint": "strategy",
+    "engagement_score": 1778,
+    "date": "2026-10-25"
+  },
+  {
+    "text": "Prompt engineering is the new programming. Knowing how to talk to AI models is a skill that will define careers in the next decade.",
+    "likes": 1560,
+    "comments": 203,
+    "shares": 445,
+    "topic_hint": "AI",
+    "engagement_score": 3301,
+    "date": "2026-10-24"
+  },
+  {
+    "text": "Your team's culture is defined by what behavior you tolerate, not what you preach. Actions speak louder than mission statements.",
+    "likes": 2100,
+    "comments": 287,
+    "shares": 620,
+    "topic_hint": "leadership",
+    "engagement_score": 4534,
+    "date": "2026-10-23"
+  },
+  {
+    "text": "Microlearning is the future of corporate training. 5-minute focused modules beat 2-hour workshops every time for retention and application. Less is more when it comes to learning.",
+    "likes": 760,
+    "comments": 91,
+    "shares": 210,
+    "topic_hint": "education",
+    "engagement_score": 1572,
+    "date": "2026-10-22"
+  },
+  {
+    "text": "Personalized learning pathways powered by AI can improve student outcomes by up to 50%. Education technology isn't replacing teachers \u2014 it's giving them superpowers.",
+    "likes": 890,
+    "comments": 112,
+    "shares": 245,
+    "topic_hint": "education",
+    "engagement_score": 1849,
+    "date": "2026-10-21"
+  },
+  {
+    "text": "The companies that will dominate the next decade are building data moats today. Proprietary data + AI = an insurmountable competitive advantage.",
+    "likes": 1560,
+    "comments": 198,
+    "shares": 430,
+    "topic_hint": "strategy",
+    "engagement_score": 3246,
+    "date": "2026-10-20"
+  },
+  {
+    "text": "Cohort-based courses outperform self-paced ones by 3x in completion rates. Community is the missing ingredient in most e-learning platforms.",
+    "likes": 670,
+    "comments": 88,
+    "shares": 175,
+    "topic_hint": "education",
+    "engagement_score": 1371,
+    "date": "2026-10-19"
+  },
+  {
+    "text": "AI is no longer a buzzword \u2014 it's the backbone of modern business strategy. Companies that integrate machine learning into their operations see up to 40% efficiency gains. The future belongs to those who automate smartly.",
+    "likes": 1240,
+    "comments": 87,
+    "shares": 310,
+    "topic_hint": "AI",
+    "engagement_score": 2344,
+    "date": "2026-10-18"
+  },
+  {
+    "text": "Large Language Models are not just for chatbots. Enterprises are deploying them for document analysis, internal search, and automated reporting. The ROI is undeniable.",
+    "likes": 870,
+    "comments": 65,
+    "shares": 190,
+    "topic_hint": "AI",
+    "engagement_score": 1570,
+    "date": "2026-10-17"
+  },
+  {
+    "text": "Feedback is a gift. Build a culture where constructive critique flows in all directions \u2014 upward, downward, peer-to-peer. That's how organizations actually improve.",
+    "likes": 980,
+    "comments": 134,
+    "shares": 290,
+    "topic_hint": "leadership",
+    "engagement_score": 2118,
+    "date": "2026-10-16"
+  },
+  {
+    "text": "The best leaders I know have one thing in common: they listen more than they talk. Leadership is not about having all the answers \u2014 it's about asking better questions.",
+    "likes": 2340,
+    "comments": 312,
+    "shares": 710,
+    "topic_hint": "leadership",
+    "engagement_score": 5094,
+    "date": "2026-10-15"
+  },
+  {
+    "text": "The global SaaS market will hit $1 trillion by 2030. If you're building software, you're in the right place at the right time. The question is \u2014 are you building fast enough?",
+    "likes": 1100,
+    "comments": 167,
+    "shares": 380,
+    "topic_hint": "cloud",
+    "engagement_score": 2574,
+    "date": "2026-10-14"
+  },
+  {
+    "text": "Computer vision is quietly revolutionizing manufacturing. Real-time defect detection reduces waste by 30% on average. This is AI that pays for itself in months.",
+    "likes": 640,
+    "comments": 52,
+    "shares": 120,
+    "topic_hint": "AI",
+    "engagement_score": 1104,
+    "date": "2026-10-13"
+  },
+  {
+    "text": "Cloud migration isn't optional anymore \u2014 it's survival. Businesses still running legacy on-prem infrastructure are falling behind on speed, security, and cost efficiency.",
+    "likes": 890,
+    "comments": 76,
+    "shares": 200,
+    "topic_hint": "cloud",
+    "engagement_score": 1642,
+    "date": "2026-10-12"
+  },
+  {
+    "text": "Psychological safety is the #1 predictor of high-performing teams. If people are afraid to speak up, you're making decisions with incomplete information.",
+    "likes": 1890,
+    "comments": 245,
+    "shares": 560,
+    "topic_hint": "leadership",
+    "engagement_score": 4060,
+    "date": "2026-10-11"
+  },
+  {
+    "text": "The 2-minute rule changed how I work: if it takes less than 2 minutes, do it now. You'll be shocked how many mental loops this closes in a single day.",
+    "likes": 1780,
+    "comments": 223,
+    "shares": 490,
+    "topic_hint": "productivity",
+    "engagement_score": 3696,
+    "date": "2026-10-10"
+  },
+  {
+    "text": "Short-form video is the highest-ROI content format right now. A 60-second LinkedIn video gets 3x more reach than a text post with the same information. Are you leveraging it?",
+    "likes": 1780,
+    "comments": 234,
+    "shares": 510,
+    "topic_hint": "marketing",
+    "engagement_score": 3778,
+    "date": "2026-10-09"
+  },
+  {
+    "text": "Multi-cloud strategy is the new enterprise standard. Locking into one provider is a liability. Flexibility = resilience.",
+    "likes": 670,
+    "comments": 88,
+    "shares": 145,
+    "topic_hint": "cloud",
+    "engagement_score": 1281,
+    "date": "2026-10-08"
+  },
+  {
+    "text": "Serverless computing is changing how developers build products. No servers to manage, pay only for what you use, and scale automatically. This is the future of SaaS infrastructure.",
+    "likes": 540,
+    "comments": 43,
+    "shares": 98,
+    "topic_hint": "cloud",
+    "engagement_score": 920,
+    "date": "2026-10-07"
+  },
+  {
+    "text": "The LinkedIn Learning data is clear: employees who spend time on learning are 47% less likely to be stressed and 39% more likely to feel productive. Invest in your people.",
+    "likes": 1100,
+    "comments": 143,
+    "shares": 310,
+    "topic_hint": "education",
+    "engagement_score": 2316,
+    "date": "2026-10-06"
+  },
+  {
+    "text": "Remote leadership requires intentionality. You can't manage by walking around anymore. Document decisions, over-communicate context, and trust your team's output over their hours.",
+    "likes": 1320,
+    "comments": 189,
+    "shares": 430,
+    "topic_hint": "leadership",
+    "engagement_score": 2988,
+    "date": "2026-10-05"
+  },
+  {
+    "text": "Saying no is a superpower. Every time you say yes to something that doesn't matter, you're saying no to something that does. Protect your calendar ruthlessly.",
+    "likes": 2100,
+    "comments": 289,
+    "shares": 640,
+    "topic_hint": "productivity",
+    "engagement_score": 4598,
+    "date": "2026-10-04"
+  },
+  {
+    "text": "Content marketing compounding effect: the post you wrote 6 months ago is still getting views. Unlike paid ads, great content keeps working while you sleep.",
+    "likes": 1230,
+    "comments": 156,
+    "shares": 340,
+    "topic_hint": "marketing",
+    "engagement_score": 2562,
+    "date": "2026-10-03"
+  },
+  {
+    "text": "AI ethics matters more than ever. As models become embedded in hiring, lending, and healthcare, we need transparency, fairness, and accountability baked in from day one.",
+    "likes": 720,
+    "comments": 98,
+    "shares": 155,
+    "topic_hint": "AI",
+    "engagement_score": 1381,
+    "date": "2026-10-02"
+  },
+  {
+    "text": "Personal branding is not optional for executives anymore. Your LinkedIn presence is your digital handshake. 78% of B2B buyers check a seller's social profile before taking a meeting.",
+    "likes": 2100,
+    "comments": 278,
+    "shares": 590,
+    "topic_hint": "marketing",
+    "engagement_score": 4426,
+    "date": "2026-10-31"
+  },
+  {
+    "text": "The rise of generative AI is transforming content creation, coding, customer support, and even legal drafting. We're in the most exciting era of tech since the internet itself.",
+    "likes": 980,
+    "comments": 134,
+    "shares": 270,
+    "topic_hint": "AI",
+    "engagement_score": 2058,
+    "date": "2026-10-30"
+  },
+  {
+    "text": "First-mover advantage is overrated. Second-mover advantage \u2014 learning from others' mistakes and executing better \u2014 wins far more often. Think Google vs. AltaVista.",
+    "likes": 1890,
+    "comments": 267,
+    "shares": 520,
+    "topic_hint": "strategy",
+    "engagement_score": 3984,
+    "date": "2026-10-29"
+  },
+  {
+    "text": "The most productive people I know don't manage time \u2014 they manage energy. A 2-hour deep work block in the morning beats 6 hours of distracted grinding.",
+    "likes": 2560,
+    "comments": 345,
+    "shares": 780,
+    "topic_hint": "productivity",
+    "engagement_score": 5590,
+    "date": "2026-10-28"
+  },
+  {
+    "text": "Async communication is the unlock for distributed teams. When everyone can respond on their own schedule, you eliminate meeting overload and unlock deep work. Default to async.",
+    "likes": 1230,
+    "comments": 167,
+    "shares": 385,
+    "topic_hint": "productivity",
+    "engagement_score": 2719,
+    "date": "2026-10-27"
+  },
+  {
+    "text": "The algorithm rewards consistency over virality. Post 3x a week with genuine insight for 90 days and watch what happens to your reach. Slow and steady wins LinkedIn.",
+    "likes": 980,
+    "comments": 123,
+    "shares": 265,
+    "topic_hint": "marketing",
+    "engagement_score": 2021,
+    "date": "2026-10-26"
+  },
+  {
+    "text": "Product-market fit isn't a milestone, it's a moving target. What your customers needed last year may not be what they need today. Stay close to the problem.",
+    "likes": 1340,
+    "comments": 175,
+    "shares": 365,
+    "topic_hint": "strategy",
+    "engagement_score": 2785,
+    "date": "2026-10-25"
+  },
+  {
+    "text": "The half-life of a technical skill is now 2.5 years. Continuous learning isn't a nice-to-have \u2014 it's a survival skill in the modern workforce.",
+    "likes": 1450,
+    "comments": 178,
+    "shares": 390,
+    "topic_hint": "education",
+    "engagement_score": 2976,
+    "date": "2026-10-24"
+  },
+  {
+    "text": "OKRs only work if leadership models them publicly. When the CEO shares their quarterly goals openly, the whole organization follows. Transparency is infectious.",
+    "likes": 870,
+    "comments": 109,
+    "shares": 230,
+    "topic_hint": "strategy",
+    "engagement_score": 1778,
+    "date": "2026-10-23"
+  },
+  {
+    "text": "Prompt engineering is the new programming. Knowing how to talk to AI models is a skill that will define careers in the next decade.",
+    "likes": 1560,
+    "comments": 203,
+    "shares": 445,
+    "topic_hint": "AI",
+    "engagement_score": 3301,
+    "date": "2026-10-22"
+  },
+  {
+    "text": "Your team's culture is defined by what behavior you tolerate, not what you preach. Actions speak louder than mission statements.",
+    "likes": 2100,
+    "comments": 287,
+    "shares": 620,
+    "topic_hint": "leadership",
+    "engagement_score": 4534,
+    "date": "2026-10-21"
+  },
+  {
+    "text": "Microlearning is the future of corporate training. 5-minute focused modules beat 2-hour workshops every time for retention and application. Less is more when it comes to learning.",
+    "likes": 760,
+    "comments": 91,
+    "shares": 210,
+    "topic_hint": "education",
+    "engagement_score": 1572,
+    "date": "2026-10-20"
+  },
+  {
+    "text": "Personalized learning pathways powered by AI can improve student outcomes by up to 50%. Education technology isn't replacing teachers \u2014 it's giving them superpowers.",
+    "likes": 890,
+    "comments": 112,
+    "shares": 245,
+    "topic_hint": "education",
+    "engagement_score": 1849,
+    "date": "2026-10-19"
+  },
+  {
+    "text": "The companies that will dominate the next decade are building data moats today. Proprietary data + AI = an insurmountable competitive advantage.",
+    "likes": 1560,
+    "comments": 198,
+    "shares": 430,
+    "topic_hint": "strategy",
+    "engagement_score": 3246,
+    "date": "2026-10-18"
+  },
+  {
+    "text": "Cohort-based courses outperform self-paced ones by 3x in completion rates. Community is the missing ingredient in most e-learning platforms.",
+    "likes": 670,
+    "comments": 88,
+    "shares": 175,
+    "topic_hint": "education",
+    "engagement_score": 1371,
+    "date": "2026-10-17"
+  },
+  {
+    "text": "AI is no longer a buzzword \u2014 it's the backbone of modern business strategy. Companies that integrate machine learning into their operations see up to 40% efficiency gains. The future belongs to those who automate smartly.",
+    "likes": 1240,
+    "comments": 87,
+    "shares": 310,
+    "topic_hint": "AI",
+    "engagement_score": 2344,
+    "date": "2026-10-16"
+  },
+  {
+    "text": "Large Language Models are not just for chatbots. Enterprises are deploying them for document analysis, internal search, and automated reporting. The ROI is undeniable.",
+    "likes": 870,
+    "comments": 65,
+    "shares": 190,
+    "topic_hint": "AI",
+    "engagement_score": 1570,
+    "date": "2026-10-15"
+  },
+  {
+    "text": "Feedback is a gift. Build a culture where constructive critique flows in all directions \u2014 upward, downward, peer-to-peer. That's how organizations actually improve.",
+    "likes": 980,
+    "comments": 134,
+    "shares": 290,
+    "topic_hint": "leadership",
+    "engagement_score": 2118,
+    "date": "2026-10-14"
+  },
+  {
+    "text": "The best leaders I know have one thing in common: they listen more than they talk. Leadership is not about having all the answers \u2014 it's about asking better questions.",
+    "likes": 2340,
+    "comments": 312,
+    "shares": 710,
+    "topic_hint": "leadership",
+    "engagement_score": 5094,
+    "date": "2026-10-13"
+  },
+  {
+    "text": "The global SaaS market will hit $1 trillion by 2030. If you're building software, you're in the right place at the right time. The question is \u2014 are you building fast enough?",
+    "likes": 1100,
+    "comments": 167,
+    "shares": 380,
+    "topic_hint": "cloud",
+    "engagement_score": 2574,
+    "date": "2026-10-12"
+  },
+  {
+    "text": "Computer vision is quietly revolutionizing manufacturing. Real-time defect detection reduces waste by 30% on average. This is AI that pays for itself in months.",
+    "likes": 640,
+    "comments": 52,
+    "shares": 120,
+    "topic_hint": "AI",
+    "engagement_score": 1104,
+    "date": "2026-10-11"
+  },
+  {
+    "text": "Cloud migration isn't optional anymore \u2014 it's survival. Businesses still running legacy on-prem infrastructure are falling behind on speed, security, and cost efficiency.",
+    "likes": 890,
+    "comments": 76,
+    "shares": 200,
+    "topic_hint": "cloud",
+    "engagement_score": 1642,
+    "date": "2026-10-10"
+  },
+  {
+    "text": "Psychological safety is the #1 predictor of high-performing teams. If people are afraid to speak up, you're making decisions with incomplete information.",
+    "likes": 1890,
+    "comments": 245,
+    "shares": 560,
+    "topic_hint": "leadership",
+    "engagement_score": 4060,
+    "date": "2026-10-09"
+  },
+  {
+    "text": "The 2-minute rule changed how I work: if it takes less than 2 minutes, do it now. You'll be shocked how many mental loops this closes in a single day.",
+    "likes": 1780,
+    "comments": 223,
+    "shares": 490,
+    "topic_hint": "productivity",
+    "engagement_score": 3696,
+    "date": "2026-10-08"
+  },
+  {
+    "text": "Short-form video is the highest-ROI content format right now. A 60-second LinkedIn video gets 3x more reach than a text post with the same information. Are you leveraging it?",
+    "likes": 1780,
+    "comments": 234,
+    "shares": 510,
+    "topic_hint": "marketing",
+    "engagement_score": 3778,
+    "date": "2026-10-07"
+  },
+  {
+    "text": "Multi-cloud strategy is the new enterprise standard. Locking into one provider is a liability. Flexibility = resilience.",
+    "likes": 670,
+    "comments": 88,
+    "shares": 145,
+    "topic_hint": "cloud",
+    "engagement_score": 1281,
+    "date": "2026-10-06"
+  },
+  {
+    "text": "Serverless computing is changing how developers build products. No servers to manage, pay only for what you use, and scale automatically. This is the future of SaaS infrastructure.",
+    "likes": 540,
+    "comments": 43,
+    "shares": 98,
+    "topic_hint": "cloud",
+    "engagement_score": 920,
+    "date": "2026-10-05"
+  },
+  {
+    "text": "The LinkedIn Learning data is clear: employees who spend time on learning are 47% less likely to be stressed and 39% more likely to feel productive. Invest in your people.",
+    "likes": 1100,
+    "comments": 143,
+    "shares": 310,
+    "topic_hint": "education",
+    "engagement_score": 2316,
+    "date": "2026-10-04"
+  },
+  {
+    "text": "Remote leadership requires intentionality. You can't manage by walking around anymore. Document decisions, over-communicate context, and trust your team's output over their hours.",
+    "likes": 1320,
+    "comments": 189,
+    "shares": 430,
+    "topic_hint": "leadership",
+    "engagement_score": 2988,
+    "date": "2026-10-03"
+  },
+  {
+    "text": "Saying no is a superpower. Every time you say yes to something that doesn't matter, you're saying no to something that does. Protect your calendar ruthlessly.",
+    "likes": 2100,
+    "comments": 289,
+    "shares": 640,
+    "topic_hint": "productivity",
+    "engagement_score": 4598,
+    "date": "2026-10-02"
+  }
+] "date": "2026-10-02"
+  }
+]
